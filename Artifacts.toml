@@ -1,11 +1,11 @@
 [[libkrun]]
 arch = "aarch64"
-git-tree-sha1 = "1e9dd0e797054bebe0bec91aa746b8bbd1d08afb"
+git-tree-sha1 = "3f52318e443c3918141eb012a3bbbb255f5c1120"
 os = "macos"
 
     [[libkrun.download]]
-    sha256 = "f28caf24a6d88f2bfc5236c097a3fc067e7162f9af318a065f117388f87712b0"
-    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+0/libkrun.v1.19.8.aarch64-apple-darwin.tar.gz"
+    sha256 = "c4f8f8d49e42d2adf4428c1aec8f287175fed47801dd17c3358bc7a8e776ccf0"
+    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+1/libkrun.v1.19.8.aarch64-apple-darwin.tar.gz"
 [[libkrun]]
 arch = "aarch64"
 git-tree-sha1 = "80df847cdadfa09c149dc653c26c4efd5a39068c"
@@ -14,7 +14,7 @@ os = "linux"
 
     [[libkrun.download]]
     sha256 = "889f29d8134e36f6958ed6377c73543e66ddad8fedab5369a6a7619ceb50b192"
-    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+0/libkrun.v1.19.8.aarch64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+1/libkrun.v1.19.8.aarch64-linux-gnu.tar.gz"
 [[libkrun]]
 arch = "aarch64"
 git-tree-sha1 = "29c694bf67008457b1e8a24c5930166c3445669a"
@@ -23,7 +23,7 @@ os = "linux"
 
     [[libkrun.download]]
     sha256 = "664d678f7a6b2adfd341a5ef40f2641f753d4d2e36362a2091002633c286a027"
-    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+0/libkrun.v1.19.8.aarch64-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+1/libkrun.v1.19.8.aarch64-linux-musl.tar.gz"
 [[libkrun]]
 arch = "x86_64"
 git-tree-sha1 = "61254f468ff30e79d91d1d897137fb261d2ed5ae"
@@ -32,7 +32,7 @@ os = "linux"
 
     [[libkrun.download]]
     sha256 = "f97ffb77d844d39f5ab3e8d96bcd97164c4c14923de6095c76a48b56a6792e6b"
-    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+0/libkrun.v1.19.8.x86_64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+1/libkrun.v1.19.8.x86_64-linux-gnu.tar.gz"
 [[libkrun]]
 arch = "x86_64"
 git-tree-sha1 = "1db527df308e5ad00c509bc96577ae99bcab9347"
@@ -41,4 +41,4 @@ os = "linux"
 
     [[libkrun.download]]
     sha256 = "c279cd75cf3d24a6ebd8d75247122417eaabe12e726453a3ceec251c8f2326b6"
-    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+0/libkrun.v1.19.8.x86_64-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/libkrun_jll.jl/releases/download/libkrun-v1.19.8+1/libkrun.v1.19.8.x86_64-linux-musl.tar.gz"

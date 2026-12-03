@@ -1,0 +1,16 @@
+version = "1.19.8+0"
+name = "libkrun_jll"
+uuid = "91865582-4965-59b3-9514-b3a71dcc345d"
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+libkrunfw_jll = "2ab0e601-4587-5149-b830-a429144324ad"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+
+[compat]
+Libdl = "< 0.0.1, 1"
+julia = "1.6"
+JLLWrappers = "1.7.0"
+libkrunfw_jll = "5.6.4"
+Artifacts = "< 0.0.1, 1"
